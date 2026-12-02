@@ -11,6 +11,24 @@ This is the second Rotorwash. The first one flies a procedural island and
 lives at [rotorwash-game](https://github.com/devnullnoop/rotorwash-game).
 Both run the same blade-element flight model.
 
+## Story demo: Follow the boxes home
+
+[![Story demo](media/demo_poster.jpg)](media/rotorwash_follow_the_boxes_home.mp4)
+
+*Click the image for the story demo (1 min 35 s, with sound).*
+
+The game has a story in two parts. In part one, enemy forces arrive at
+American ports inside shipping containers. You defend the capital, and
+nothing there scores. In part two, you launch from a ship and strike the
+ports the containers came from. Enemy defences and buildings score.
+
+The enemy maps in the demo were built after v1.2.0. The v1.2.0 download does
+not include them. The story is a work of fiction.
+
+Demo map data: OpenStreetMap contributors (ODbL) and Overture Maps. Demo
+imagery: Copernicus Sentinel-2, Satellogic EarthView (CC BY 4.0), and NASA.
+Music in both videos: Heavy Dubstep Bass Drop EDM by Alex Morgan (Pixabay).
+
 ## Download and install
 
 Grab the game and at least one city from the
