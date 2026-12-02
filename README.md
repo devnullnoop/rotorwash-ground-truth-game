@@ -4,8 +4,9 @@
 
 *Click the image for the highlight reel (2 min 36 s, with sound).*
 
-Helicopter combat over real US cities. The terrain, the streets, the bridges,
-and the buildings come from public survey data. Free for macOS and Windows.
+Helicopter combat over real cities. You defend four US cities, then strike
+eight enemy capitals and ports. The terrain, the streets, the bridges, and
+the buildings come from public survey data. Free for macOS and Windows.
 
 This is the second Rotorwash. The first one flies a procedural island and
 lives at [rotorwash-game](https://github.com/devnullnoop/rotorwash-game).
@@ -22,11 +23,8 @@ American ports inside shipping containers. You defend the capital, and
 nothing there scores. In part two, you launch from a ship and strike the
 ports the containers came from. Enemy defences and buildings score.
 
-The enemy maps in the demo were built after v1.2.0. The v1.2.0 download does
-not include them. The story is a work of fiction.
+Every map in the demo is in the download. The story is a work of fiction.
 
-Demo map data: OpenStreetMap contributors (ODbL) and Overture Maps. Demo
-imagery: Copernicus Sentinel-2, Satellogic EarthView (CC BY 4.0), and NASA.
 Music in both videos: Heavy Dubstep Bass Drop EDM by Alex Morgan (Pixabay).
 
 ## Download and install
@@ -38,7 +36,7 @@ Grab the game and at least one city from the
 2. Make a folder named `packs` next to the app (macOS) or next to
    `GroundTruth.exe` (Windows).
 3. Unzip each city into it, so it looks like `packs/dc`, `packs/nyc`,
-   `packs/sf`, `packs/miami`.
+   `packs/moscow`, `packs/tianjin`.
 4. Start the game, press Esc, pick the city, restart.
 
 macOS: the app is signed ad hoc, not notarized. Right-click, Open, then Open
@@ -52,7 +50,7 @@ then Run anyway.
 | CPU | 4 cores | 6+ cores |
 | RAM | 8 GB | 16 GB |
 | GPU | Vulkan capable (GTX 1060 / RX 580 class), or any Apple Silicon | GTX 1660 / RX 5600 or better |
-| Disk | 1 GB game + 0.4 to 0.7 GB per city | all four cities, about 3 GB total; optional DC detail imagery adds 2.5 GB |
+| Disk | 1 GB game + 0.5 to 0.7 GB per city | all twelve cities, about 8 GB total; optional DC detail imagery adds 2.5 GB |
 | OS | macOS 11 / Windows 10 64-bit | |
 
 Development and testing happen on Apple Silicon. The Windows build comes off
@@ -61,8 +59,17 @@ If something is wrong on your machine, open an issue with your GPU model.
 
 ## What is in the box
 
-- Four flyable cities built from USGS 1 m terrain, aerial imagery, and
+- Four US cities built from USGS 1 m terrain, aerial imagery, and
   OpenStreetMap vectors: Washington DC, New York, Miami, San Francisco.
+- Eight enemy maps built from open satellite data. The capitals are Moscow,
+  Beijing, Pyongyang, and Tehran. The ports are Petropavlovsk-Kamchatsky,
+  Tianjin, Wonsan, and Bandar Abbas.
+- A story in two parts. On a US map you defend, and nothing scores. On an
+  enemy map, enemy forces and buildings score.
+- Ship launches. At the four ports you take off from the deck of an assault
+  ship and can land there to rearm.
+- Port yards with container stacks and ship-to-shore cranes, and models of
+  capital landmarks such as the Ryugyong Hotel and the Azadi Tower.
 - A validated blade-element flight model with four assist levels, from full
   realism to a forgiving mode anyone can fly.
 - Weapons with a real fire-control HUD: gun with impact pip, rockets with a
@@ -106,7 +113,15 @@ assembled from measurements.
   average daily traffic a road authority measures for each segment.
 - Helipads are the real ones. Land on the pad at National Airport and the
   game rearms you there.
-- The water level in each city sits at the surveyed tide datum.
+- The water level in each US city sits at the surveyed tide datum.
+
+The enemy maps use what open data exists for those places. Terrain is the
+Copernicus GLO-30 elevation model at 30 meters per post. Ground imagery is
+Sentinel-2 at 10 meters, sharpened with 1 meter Satellogic EarthView scenes
+where they cover the map. Pyongyang uses a mosaic of NASA astronaut
+photographs. Close to the ground, the game draws generated detail over that
+imagery. Buildings come from OpenStreetMap and Overture Maps, with heights
+from 3D-GloBFP and GHSL. These maps are less exact than the US ones.
 
 ## Controls
 
@@ -121,4 +136,9 @@ A gamepad works: left stick collective and pedals, right stick cyclic.
 The game and the city packs are free to download and play. City packs contain
 compiled meshes and textures derived from USGS, the District of Columbia
 OCTO Orthophoto 2023 (CC BY 4.0), Virginia VBMP (VGIN), USDA NAIP, and
-OpenStreetMap (ODbL) sources. Third-party credits ship inside the game.
+OpenStreetMap (ODbL) sources. The enemy city packs are derived from
+OpenStreetMap and Overture Maps (ODbL), the Copernicus GLO-30 elevation
+model, Copernicus Sentinel-2 data, Satellogic EarthView (CC BY 4.0), NASA
+astronaut photography, 3D-GloBFP (CC BY 4.0), and GHSL (CC BY 4.0). Each
+pack lists its full credits in its `city.json` file. Third-party credits
+ship inside the game.
